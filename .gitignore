@@ -1,0 +1,14 @@
+node_modules/
+data/
+.env*
+# Built by build.mjs for pasting into Apps Script
+Index.html
+Yoklama-tek-dosya.txt
+# Backups hold student names
+*yedek*.json
+# Sign-in and deployment state
+token.json
+pending.json
+state.json
+.clasprc.json
+.clasp.json
